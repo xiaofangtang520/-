@@ -1,0 +1,59 @@
+.app-detail-view {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.page-header {
+  margin-bottom: 20px;
+}
+
+.page-title {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.skeleton-wrapper {
+  display: flex;
+  padding: 20px;
+}
+
+.app-card {
+  margin-bottom: 20px;
+}
+
+.app-detail-header {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.app-detail-info {
+  flex: 1;
+  margin-left: 20px;
+}
+
+.app-category {
+  margin: 10px 0;
+}
+
+.app-url {
+  margin: 5px 0;
+}
+
+.app-url .label {
+  color: #606266;
+  margin-right: 5px;
+}
+
+.app-actions {
+  align-self: flex-start;
+}
+
+.app-detail-body {
+  margin-top: 20px;
+}
+
+.app-desc {
+  margin-bottom: 30px;
+  white-space: pre-line;
+  color: #606266;
+} 

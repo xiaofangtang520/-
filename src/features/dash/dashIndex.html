@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>仪表盘</title>
+  <base href="/dashboard/">
+  <script>
+    // 页面加载初始化日志
+    console.log('【浏览器】页面初始化开始，时间:', new Date().toISOString());
+    console.log('【浏览器】当前URL:', window.location.href);
+    console.log('【浏览器】路径名:', window.location.pathname);
+    console.log('【浏览器】主机名:', window.location.hostname);
+    console.log('【浏览器】端口号:', window.location.port);
+    
+    // 全局错误处理
+    window.addEventListener('error', function(event) {
+      console.error('【浏览器-错误】全局错误:', event.message, event.filename, event.lineno, event.colno);
+    });
+  </script>
+</head>
+<body>
+  <div id="app"></div>
+  <script type="module" src="./dashMain.ts"></script>
+</body>
+</html> 

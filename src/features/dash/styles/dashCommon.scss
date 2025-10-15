@@ -1,0 +1,74 @@
+@use './variables.scss' as *;
+
+// 页面通用样式
+.page-container {
+  padding: $spacing-lg;
+  width: 100%;
+  box-sizing: border-box;
+
+  @media (max-width: $tablet-breakpoint) {
+    padding: $spacing-md;
+  }
+}
+
+// 页面头部样式
+.page-header {
+  margin-bottom: $spacing-lg;
+
+  .header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: $spacing-lg;
+  }
+
+  h1 {
+    font-size: 24px;
+    font-weight: 500;
+    color: #303133;
+    margin: 0;
+  }
+}
+
+// 返回按钮样式
+.back-button {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+}
+
+// 卡片容器样式
+.content-card {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: $spacing-lg;
+  box-shadow: $shadow-default;
+}
+
+// 加载状态容器
+.loading-container,
+.error-container,
+.empty-container {
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+// 分页容器
+.pagination-container {
+  margin-top: $spacing-lg;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.dashboard-section {
+  margin-bottom: 2rem;
+  
+  &-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: $text-primary;
+  }
+}

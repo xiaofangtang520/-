@@ -1,0 +1,47 @@
+// 用户管理模块样式索引
+@use '@/shared/styles/common/page-header.scss';
+@use './admUsrUserManagement.scss';
+
+// 用户管理组件样式
+.user-management-container {
+  padding: 20px;
+  
+  .back-button-container {
+    margin-bottom: 16px;
+    
+    .back-button {
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      
+      .el-icon {
+        margin-right: 4px;
+      }
+    }
+  }
+  
+  .management-card {
+    margin-bottom: 20px;
+    
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      
+      h2 {
+        margin: 0;
+        font-size: 18px;
+      }
+      
+      .search-container {
+        width: 300px;
+      }
+    }
+  }
+  
+  .pagination-container {
+    margin-top: 20px;
+    display: flex;
+    justify-content: flex-end;
+  }
+} 

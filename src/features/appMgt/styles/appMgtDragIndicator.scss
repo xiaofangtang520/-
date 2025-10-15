@@ -1,0 +1,54 @@
+/* 拖拽图标样式 */
+.drag-icon {
+  position: fixed;
+  z-index: 2000;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.2));
+  
+  .app-icon {
+    width: 62px;
+    height: 62px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    
+    span {
+      font-size: 26px;
+    }
+  }
+  
+  .drag-icon-shadow {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+    background: rgba(0, 0, 0, 0.2);
+    filter: blur(14px);
+    transform: scale(1.15);
+    z-index: -1;
+  }
+}
+
+/* 移动端样式优化 */
+@media (max-width: 768px) {
+  .drag-icon {
+    .app-icon {
+      width: 70px; /* 更大的拖拽图标 */
+      height: 70px;
+      
+      span {
+        font-size: 30px;
+      }
+    }
+    
+    .drag-icon-shadow {
+      transform: scale(1.2);
+      filter: blur(18px);
+    }
+  }
+} 

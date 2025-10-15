@@ -1,0 +1,59 @@
+/* 删除区域样式 */
+.delete-zone {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 170px;
+  height: 60px;
+  background-color: rgba(245, 108, 108, 0.08);
+  border: 2px dashed rgba(245, 108, 108, 0.4);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  
+  &.active {
+    background-color: rgba(245, 108, 108, 0.15);
+    border: 2px solid rgba(245, 108, 108, 0.7);
+    transform: translateX(-50%) scale(1.05);
+    box-shadow: 0 4px 12px rgba(245, 108, 108, 0.25);
+  }
+  
+  .delete-icon {
+    font-size: 22px;
+    margin-right: 10px;
+  }
+  
+  .delete-text {
+    font-size: 15px;
+    color: #f56c6c;
+    font-weight: 500;
+  }
+}
+
+/* 移动端优化删除区域 */
+@media (max-width: 768px) {
+  .delete-zone {
+    bottom: 15px;
+    width: 200px; /* 更宽的删除区域 */
+    height: 70px; /* 更高的删除区域 */
+    border-width: 2px;
+    
+    &.active {
+      transform: translateX(-50%) scale(1.08); /* 更明显的激活效果 */
+    }
+    
+    .delete-icon {
+      font-size: 26px;
+    }
+    
+    .delete-text {
+      font-size: 16px;
+    }
+  }
+} 

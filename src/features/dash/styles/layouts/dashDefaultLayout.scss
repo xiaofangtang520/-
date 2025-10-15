@@ -1,0 +1,107 @@
+/**
+ * DefaultLayout 组件样式
+ * 从DefaultLayout.vue提取而来，实现样式与组件逻辑分离
+ */
+
+.default-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.header {
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 0 20px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  
+  .logo-image {
+    height: 32px;
+    width: auto;
+    margin-right: 8px;
+  }
+  
+  .logo-text {
+    font-size: 18px;
+    font-weight: 600;
+    color: #303133;
+  }
+}
+
+/* 顶部菜单样式 */
+.top-menu {
+  border-bottom: none;
+  flex: 1;
+  padding: 0 20px;
+  
+  :deep(.el-menu-item) {
+    height: 60px;
+    line-height: 60px;
+  }
+}
+
+.user-menu {
+  display: flex;
+  align-items: center;
+  
+  .user-info {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    padding: 0 8px;
+    height: 40px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+    
+    &:hover {
+      background-color: #f0f2f5;
+    }
+    
+    .username {
+      margin: 0 8px;
+      font-size: 14px;
+      color: #303133;
+    }
+  }
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+  background-color: #f5f7fa;
+  overflow-y: auto;
+}
+
+.footer {
+  background-color: #fff;
+  border-top: 1px solid #e0e0e0;
+  padding: 15px 0;
+  text-align: center;
+  color: #909399;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 0 10px;
+  }
+  
+  .top-menu {
+    padding: 0 5px;
+  }
+  
+  .username {
+    display: none;
+  }
+} 

@@ -1,0 +1,457 @@
+$sidebar-width: 140px;
+$card-gap: 10px;
+$card-bg: #fff;
+$card-radius: 10px;
+$card-shadow: 0 1px 3px rgba(0,0,0,0.03);
+
+.app-mgt-view {
+  display: flex;
+  flex-direction: column;
+  min-height: 80vh;
+  background: #fff;
+  position: relative;
+  padding: 0;
+  margin: 0;
+  gap: 0;
+}
+
+.app-mgt-group-list {
+  width: 100%;
+  padding: 8px 0;
+  margin-bottom: 5px;
+  
+  .group-item {
+    padding: 8px 12px;
+    cursor: pointer;
+    color: #606266;
+    position: relative;
+    transition: all 0.3s ease;
+    font-size: 16px;
+    font-weight: 500;
+    
+    &.active {
+      color: #409EFF;
+      font-weight: bold;
+    }
+    
+    &.drag-target {
+      background: #ecf5ff;
+      color: #409EFF;
+      
+      &::after {
+        content: '放置到此分组';
+        position: absolute;
+        right: 10px;
+        top: 50%;
+        transform: translateY(-50%);
+        font-size: 12px;
+        color: #409EFF;
+        white-space: nowrap;
+      }
+    }
+  }
+}
+
+.app-mgt-main {  
+  flex: 1;  
+  padding: 0;  
+  margin: 0;  
+  display: flex;  
+  flex-direction: column;  
+  align-items: flex-start;  
+  position: relative;  
+  width: 100%;  
+  padding-bottom: 0;
+  gap: 0;
+}
+
+.app-group-section {
+  margin: 0;
+  padding: 0;
+  position: relative;
+  border-radius: 0;
+  transition: all 0.18s ease;
+  background-color: #fff;
+  box-shadow: none;
+  width: 100%;
+  margin-bottom: 0;
+  
+  &::after {
+    display: none;
+  }
+  
+  /* 高亮效果 */
+  &.target-group-section {
+    background-color: #edf5ff;
+    box-shadow: inset 0 0 0 2px rgba(64, 158, 255, 0.25);
+    z-index: 5;
+  }
+}
+
+.group-header {
+  font-size: 15px;
+  font-weight: 500;
+  margin: 0; 
+  padding: 8px 12px 6px;
+  color: #333;
+  border-radius: 0;
+  position: relative;
+  transition: all 0.18s ease;
+  border-bottom: 1px solid #f5f5f5;
+  background-color: #fcfcfc;
+  
+  &.compact-group-header {
+    padding: 8px 12px 6px;
+    margin-bottom: 0;
+    font-size: 14px;
+    border-bottom: 1px solid #f5f5f5;
+  }
+  
+  &.target-group {
+    background-color: #edf5ff;
+    color: #409EFF;
+    font-weight: 500;
+  }
+}
+
+.app-mgt-app-list {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  margin: 0;
+  padding: 8px 10px 5px;
+  min-height: 60px;
+  position: relative;
+  border-radius: 0;
+  transition: all 0.18s ease;
+  line-height: 1;
+  font-size: 0; /* 消除inline元素间的空白 */
+  
+  & > * {
+    font-size: 14px; /* 恢复子元素的字体大小 */
+  }
+  
+  &.highlight-drop-area {
+    background-color: rgba(64, 158, 255, 0.06);
+    border: 1px dashed rgba(64, 158, 255, 0.35);
+    min-height: 60px;
+    padding: 8px 10px 5px;
+    margin: 0;
+  }
+}
+
+.app-mgt-app-card {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  width: 76px; 
+  height: 82px;
+  position: relative;
+  touch-action: none; /* 禁用浏览器默认触摸行为 */
+  -webkit-touch-callout: none; /* 禁止iOS上的触摸菜单 */
+  -webkit-tap-highlight-color: transparent; /* 移除iOS点击高亮 */
+  transition: transform 0.18s ease, opacity 0.18s ease;
+  cursor: pointer;
+  user-select: none;
+  margin: 0 8px 5px 0;
+  padding: 5px 0 0;
+  border-radius: 0;
+  vertical-align: top;
+  box-sizing: border-box;
+  
+  &:active {
+    transform: scale(0.96);
+  }
+  
+  &:hover {
+    background-color: rgba(0, 0, 0, 0.02);
+    
+    .app-icon {
+      transform: translateY(-2px);
+      box-shadow: 0 5px 10px rgba(0,0,0,0.12);
+    }
+  }
+  
+  &.being-dragged {
+    opacity: 0.5;
+    transform: scale(0.95);
+  }
+  
+  .app-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 4px;
+    color: white;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    transition: all 0.2s ease;
+    position: relative;
+    overflow: hidden;
+    
+    &::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 40%;
+      background: linear-gradient(to bottom, rgba(255,255,255,0.3), rgba(255,255,255,0));
+      border-radius: 14px 14px 0 0;
+    }
+    
+    span {
+      font-size: 24px;
+      position: relative;
+      z-index: 2;
+    }
+  }
+  
+  .app-name {
+    font-size: 14px;
+    color: #303133;
+    text-align: center;
+    width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    padding: 0;
+    margin: 0;
+    line-height: 1.2;
+  }
+}
+
+/* 占位元素样式 */
+.app-card-placeholder {
+  width: 76px;
+  height: 82px;
+  margin: 0 8px 5px 0;
+  padding: 0;
+  display: inline-block;
+  vertical-align: top;
+}
+
+/* 删除区域样式 */
+.delete-zone {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 170px;
+  height: 60px;
+  background-color: rgba(245, 108, 108, 0.08);
+  border: 2px dashed rgba(245, 108, 108, 0.4);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  
+  &.active {
+    background-color: rgba(245, 108, 108, 0.15);
+    border: 2px solid rgba(245, 108, 108, 0.7);
+    transform: translateX(-50%) scale(1.05);
+    box-shadow: 0 4px 12px rgba(245, 108, 108, 0.25);
+  }
+  
+  .delete-icon {
+    font-size: 22px;
+    margin-right: 10px;
+  }
+  
+  .delete-text {
+    font-size: 15px;
+    color: #f56c6c;
+    font-weight: 500;
+  }
+}
+
+/* 可用于分组内没有应用时显示的提示 */
+.empty-group-hint {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 0;
+  color: #909399;
+  font-size: 13px;
+  
+  .empty-icon {
+    font-size: 20px;
+    margin-bottom: 5px;
+    opacity: 0.6;
+  }
+}
+
+/* 紧凑版头部 */
+.compact-header {
+  padding: 8px 10px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* 移动端样式优化 */
+@media (max-width: 768px) {
+  .app-mgt-app-card {
+    width: 75px;
+    height: 90px; /* 增加高度，便于触摸 */
+    margin: 0 8px 10px 0; /* 增加底部间距，避免触摸干扰 */
+    padding: 8px 0 0; /* 增加顶部内边距 */
+    
+    &:active {
+      transform: scale(0.94); /* 更明显的按下效果 */
+      background-color: rgba(0, 0, 0, 0.03);
+    }
+    
+    .app-icon {
+      width: 60px; /* 增大触摸目标 */
+      height: 60px;
+      
+      span {
+        font-size: 24px;
+      }
+    }
+    
+    .app-name {
+      font-size: 13px;
+      margin-top: 4px; /* 增加间距 */
+    }
+  }
+  
+  /* 移动端优化删除区域 */
+  .delete-zone {
+    bottom: 15px;
+    width: 200px; /* 更宽的删除区域 */
+    height: 70px; /* 更高的删除区域 */
+    border-width: 2px;
+    
+    &.active {
+      transform: translateX(-50%) scale(1.08); /* 更明显的激活效果 */
+    }
+    
+    .delete-icon {
+      font-size: 26px;
+    }
+    
+    .delete-text {
+      font-size: 16px;
+    }
+  }
+  
+  /* 移动端优化头部 */
+  .back-header {
+    padding: 12px 15px;
+  }
+  
+  /* 移动端优化分组标题 */
+  .group-header {
+    padding: 12px 15px 10px;
+    font-size: 16px;
+    
+    &.compact-group-header {
+      padding: 12px 15px 10px;
+      font-size: 15px;
+    }
+  }
+  
+  /* 移动端优化卡片列表 */
+  .app-mgt-app-list {
+    padding: 12px 12px 5px;
+  }
+  
+  /* 移动端优化拖拽图标 */
+  .drag-icon {
+    .app-icon {
+      width: 70px; /* 更大的拖拽图标 */
+      height: 70px;
+      
+      span {
+        font-size: 30px;
+      }
+    }
+    
+    .drag-icon-shadow {
+      transform: scale(1.2);
+      filter: blur(18px);
+    }
+  }
+}
+
+.back-header {
+  display: flex;
+  align-items: center;
+  padding: 8px 10px;
+  font-size: 16px;
+  color: #333;
+  margin: 0;
+  border-bottom: 1px solid #f0f0f0;
+  background-color: #f9f9f9;
+  
+  .back-icon {
+    margin-right: 10px;
+    font-size: 18px;
+  }
+}
+
+/* 拖拽图标样式 */
+.drag-icon {
+  position: fixed;
+  z-index: 2000;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.2));
+  
+  .app-icon {
+    width: 62px;
+    height: 62px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    
+    span {
+      font-size: 26px;
+    }
+  }
+  
+  .drag-icon-shadow {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+    background: rgba(0, 0, 0, 0.2);
+    filter: blur(14px);
+    transform: scale(1.15);
+    z-index: -1;
+  }
+}
+
+.drag-tip {
+  display: none;
+}
+
+/* 兼容性修复，使占位元素在拆分组件中也能正常显示 */
+.app-card-placeholder {
+  width: 76px;
+  height: 82px;
+  margin: 0 8px 5px 0;
+  padding: 0;
+  display: inline-block;
+  vertical-align: top;
+}
+
+@media (max-width: 768px) {
+  .app-card-placeholder {
+    width: 75px;
+    height: 90px;
+    margin: 0 8px 10px 0;
+  }
+} 

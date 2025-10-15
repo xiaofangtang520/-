@@ -1,0 +1,22 @@
+/**
+ * 通知功能模块控制器索引 - 功能总结:
+ * 
+ * 1. 主要功能:
+ *    - 集中导出所有通知相关控制器
+ *    - 提供统一的控制器访问接口
+ * 
+ * 2. 包含的控制器:
+ *    - notcNotices: 通知管理功能
+ */
+
+const noticesController = require('./notcNotices');
+
+try {
+  module.exports = {
+    // 通知管理功能
+    ...noticesController
+  }; 
+} catch (error) {
+  console.error('通知控制器加载失败:', error);
+  throw error;
+} 

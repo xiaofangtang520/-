@@ -1,0 +1,54 @@
+@use './admAppVariables.scss' as *;
+
+.dashboard-view {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f5f7fa;
+}
+
+.app-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  max-width: 400px;
+}
+
+.app-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  &:hover .app-icon {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+  }
+}
+
+.app-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 8px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  .el-icon {
+    font-size: 30px;
+    color: white;
+  }
+}
+.invite-icon { background: linear-gradient(135deg, #67C23A, #85CE61); }
+.profile-icon { background: linear-gradient(135deg, #E6A23C, #F0C78A); }
+.notice-icon { background: linear-gradient(135deg, #409EFF, #79BBFF); }
+.auth-partner-icon { background: linear-gradient(135deg, #F56C6C, #FC9D9D); }
+
+.app-name {
+  font-size: 14px;
+  color: #303133;
+  margin-top: 5px;
+  font-weight: 500;
+} 

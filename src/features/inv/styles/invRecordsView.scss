@@ -1,0 +1,243 @@
+@use '@/shared/styles/common/page-header.scss';
+
+.invitation-records-view {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.invitation-code-card {
+  margin-bottom: 20px;
+}
+
+.invitation-code-wrapper {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.invitation-code-label {
+  font-size: 16px;
+  color: var(--color-text-secondary);
+  margin-right: 10px;
+  min-width: 90px;
+}
+
+.invitation-code-content {
+  display: flex;
+  align-items: center;
+  flex-grow: 1;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.invitation-code-box {
+  display: flex;
+  align-items: center;
+  flex-grow: 1;
+  flex-wrap: wrap;
+}
+
+.invitation-code {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--color-primary);
+  letter-spacing: 1px;
+  margin-right: 15px;
+}
+
+.invitation-code-empty {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.copy-button {
+  white-space: nowrap;
+  padding: 8px 15px;
+  font-size: 14px;
+}
+
+/* 已注册数量样式 - 修改为水平布局 */
+.registered-count {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-left: 20px;
+  
+  .registered-label {
+    font-size: 16px;
+    color: var(--color-text-secondary);
+    margin-right: 8px;
+  }
+  
+  .registered-value {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--color-primary);
+  }
+}
+
+/* 移除不需要的统计卡片样式 */
+.records-card {
+  margin-bottom: 20px;
+  
+  .el-card__body {
+    padding: 25px;  // 增加卡片内部的padding
+  }
+}
+
+.statistics-card {
+  margin-bottom: 20px;
+}
+
+.statistics-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+
+.statistic-item {
+  text-align: center;
+  
+  .statistic-value {
+    font-size: 28px;
+    font-weight: 600;
+    color: var(--color-primary);
+    margin-bottom: 4px;
+  }
+  
+  .statistic-label {
+    font-size: 14px;
+    color: var(--color-text-secondary);
+  }
+}
+
+// 邀请记录表格样式
+.invitation-record-list {
+  // 表格头部
+  .table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px; // 更大的底部边距
+    padding-bottom: 15px; // 添加底部内边距
+    border-bottom: 1px solid #ebeef5; // 添加底部边框作为视觉分隔
+    
+    .table-title {
+      h3 {
+        margin: 0;
+        font-size: 18px;
+        color: var(--color-text-primary);
+      }
+      margin-right: 20px;
+    }
+    
+    .table-actions {
+      display: flex;
+      gap: 10px;
+    }
+    
+    .table-search {
+      display: flex;
+      align-items: center;
+    }
+  }
+  
+  // 表格区域
+  .el-table {
+    margin-top: 15px; // 给表格添加上边距
+  }
+  
+  // 加载、错误和空状态
+  .loading-container,
+  .error-container,
+  .empty-container {
+    padding: 30px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .error-actions {
+    margin-top: 15px;
+  }
+  
+  // 分页容器
+  .pagination-container {
+    margin-top: 20px;
+    display: flex;
+    justify-content: flex-end;
+  }
+  
+  // 邀请码单元格
+  .code-cell {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+    .code-text {
+      font-family: monospace;
+      font-weight: 600;
+    }
+  }
+  
+  // 用户邮箱样式
+  .user-email {
+    font-size: 12px;
+    color: var(--color-text-secondary);
+    margin-top: 2px;
+  }
+}
+
+@media (max-width: 992px) {
+  .statistics-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .statistics-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .invitation-code-wrapper {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .invitation-code-label {
+    margin-bottom: 10px;
+  }
+  
+  .invitation-code-content {
+    width: 100%;
+    margin-top: 10px;
+  }
+  
+  .invitation-code-box {
+    margin-bottom: 10px;
+    width: 100%;
+  }
+  
+  .invitation-code {
+    margin-bottom: 10px;
+    width: 100%;
+    word-break: break-all;
+  }
+  
+  .copy-button {
+    margin-top: 5px;
+    margin-bottom: 10px;
+  }
+  
+  .registered-count {
+    margin-left: 0;
+    margin-top: 10px;
+    width: 100%;
+    justify-content: flex-start;
+  }
+} 

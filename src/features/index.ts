@@ -1,0 +1,17 @@
+// export * as adm from './adm';
+// export * as admInv from './admInv';
+// export * as admnotc from './admnotc';
+// export * as admPApp from './admPApp';
+// export * as admPtn from './admPtn';
+// export * as admUsr from './admUsr';
+// export * as dash from './dash';
+// export * as error from './error';
+// export * as fgtPwd from './fgtPwd';
+// export * as inv from './inv';
+export * as login from './login';
+// export * as notc from './notc';
+// export * as ptnApp from './ptnApp';
+// export * as ptnMgt from './ptnMgt';
+// export * as ptnSt from './ptnSt';
+// export * as reg from './reg';
+// export * as user from './user'; 

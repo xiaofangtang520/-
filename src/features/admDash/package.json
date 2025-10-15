@@ -1,0 +1,28 @@
+{
+  "name": "admDash",
+  "version": "1.0.0",
+  "description": "仪表盘管理子应用",
+  "main": "admDashStart.js",
+  "scripts": {
+    "dev": "vite --config admDashViteConfig.ts",
+    "build": "vite build --config admDashViteConfig.ts",
+    "preview": "vite preview --config admDashViteConfig.ts"
+  },
+  "dependencies": {
+    "axios": "^1.9.0",
+    "element-plus": "^2.9.10",
+    "pinia": "^2.3.1",
+    "vue": "^3.5.14",
+    "vue-router": "^4.5.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.50",
+    "@vitejs/plugin-vue": "^4.6.2",
+    "@vue/runtime-core": "^3.5.14",
+    "@vue/runtime-dom": "^3.5.14",
+    "sass": "^1.69.0",
+    "sass-loader": "^13.3.2",
+    "typescript": "^5.0.0",
+    "vite": "^4.5.14"
+  }
+}

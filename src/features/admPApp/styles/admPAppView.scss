@@ -1,0 +1,32 @@
+// 合作伙伴申请管理组件样式
+.partner-applications-container {
+  padding: 20px;
+}
+
+.filter-card {
+  margin-bottom: 20px;
+}
+
+.filter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.applications-card {
+  margin-bottom: 20px;
+}
+
+.pagination-container {
+  margin-top: 20px;
+  text-align: right;
+}
+
+.application-detail {
+  max-height: 60vh;
+  overflow-y: auto;
+}
+
+.review-form {
+  padding: 10px;
+} 

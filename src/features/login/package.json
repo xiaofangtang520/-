@@ -1,0 +1,23 @@
+{
+  "name": "login-module",
+  "version": "1.0.0",
+  "description": "登录模块",
+  "scripts": {
+    "dev": "vite --config loginViteConfig.ts --host --force",
+    "build": "vite build --config loginViteConfig.ts",
+    "preview": "vite preview --config loginViteConfig.ts"
+  },
+  "dependencies": {
+    "axios": "^1.9.0",
+    "element-plus": "^2.5.6",
+    "pinia": "^2.1.7",
+    "vue": "^3.4.21",
+    "vue-router": "^4.3.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "sass-embedded": "^1.89.0",
+    "typescript": "^5.4.2",
+    "vite": "^5.1.6"
+  }
+}

@@ -1,0 +1,172 @@
+.register-view {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f5f7fa;
+
+  .container {
+    width: 100%;
+    max-width: 460px;
+    padding: 20px;
+  }
+
+  .register-card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    margin-bottom: 20px;
+  }
+
+  .logo-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+
+    .logo {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #3a7bd5 0%, #6a5acd 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 20px rgba(58, 123, 213, 0.4);
+
+      .logo-icon {
+        color: white;
+        font-size: 36px;
+      }
+    }
+  }
+
+  .page-title {
+    font-size: 24px;
+    color: #303133;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+
+  .invite-code-display {
+    background-color: #f2f6fc;
+    border-radius: 4px;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-left: 4px solid #409eff;
+
+    &.is-error {
+      background-color: #fff0f0;
+      border-left-color: #f56c6c;
+    }
+
+    &.is-loading {
+      background-color: #f5f7fa;
+      border-left-color: #909399;
+    }
+
+    .invite-code-label {
+      font-size: 14px;
+      color: #606266;
+      margin-right: 5px;
+    }
+
+    .invite-code-value {
+      font-size: 16px;
+      font-weight: bold;
+      color: #303133;
+    }
+
+    .invite-code-status {
+      margin-top: 10px;
+      font-size: 14px;
+      color: #f56c6c;
+
+      &.is-loading {
+        color: #909399;
+      }
+
+      &.is-valid {
+        color: #67c23a;
+      }
+
+      .el-icon {
+        margin-right: 5px;
+        vertical-align: middle;
+      }
+    }
+  }
+
+  .login-link-container {
+    text-align: center;
+    margin-top: 20px;
+
+    p {
+      font-size: 14px;
+      color: #606266;
+    }
+
+    .login-link {
+      color: #409eff;
+      text-decoration: none;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  .copyright {
+    text-align: center;
+    font-size: 12px;
+    color: #909399;
+    margin-top: 20px;
+  }
+
+  // 全局错误信息样式
+  .global-error {
+    padding: 12px;
+    margin: 12px 0;
+    color: #f56c6c;
+    background-color: #fef0f0;
+    border: 1px solid #fbc4c4;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+
+    .el-icon {
+      color: #f56c6c;
+      font-size: 18px;
+      margin-right: 8px;
+      flex-shrink: 0;
+    }
+
+    span {
+      flex: 1;
+    }
+  }
+}
+
+// 响应式样式
+@media (max-width: 768px) {
+  .register-view {
+    .container {
+      padding: 15px;
+    }
+
+    .register-card {
+      padding: 20px;
+    }
+
+    .logo-container .logo {
+      width: 80px;
+      height: 80px;
+    }
+
+    .page-title {
+      font-size: 20px;
+      margin-bottom: 20px;
+    }
+  }
+}

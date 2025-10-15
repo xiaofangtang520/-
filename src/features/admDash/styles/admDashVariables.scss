@@ -1,0 +1,47 @@
+// Variables for the admDash module styles
+
+$primary-color: #409EFF; // Example primary color (Element Plus default blue)
+$secondary-color: #67C23A; // Example secondary color
+$text-color-regular: #606266;
+$border-color-light: #DCDFE6;
+
+// 颜色变量
+$success-color: #67C23A;
+$warning-color: #E6A23C;
+$danger-color: #F56C6C;
+$info-color: #909399;
+
+// 主题颜色
+$primary: #409EFF;
+$blue: #2468f2;
+$green: #67C23A;
+$purple: #8e44ad;
+
+// 浅色变体
+$primary-light: #ecf5ff;
+$blue-light: #e6effd;
+$green-light: #f0f9eb;
+$purple-light: #f5eef8;
+
+// 文本颜色
+$text-primary: #303133;
+$text-secondary: #909399;
+
+$primary-gradient: linear-gradient(135deg, #409EFF, #79BBFF);
+$success-gradient: linear-gradient(135deg, #67C23A, #85CE61);
+$warning-gradient: linear-gradient(135deg, #E6A23C, #F0C78A);
+$danger-gradient: linear-gradient(135deg, #F56C6C, #FC9D9D);
+$info-gradient: linear-gradient(135deg, #909399, #606266);
+
+// 布局变量
+$app-icon-size: 70px;
+$app-icon-radius: 16px;
+$spacing-sm: 8px;
+$spacing-md: 15px;
+$spacing-lg: 20px;
+$shadow-default: 0 4px 8px rgba(0, 0, 0, 0.1);
+$shadow-hover: 0 10px 15px rgba(0, 0, 0, 0.1);
+
+// 响应式断点
+$mobile-breakpoint: 768px;
+$tablet-breakpoint: 992px; 

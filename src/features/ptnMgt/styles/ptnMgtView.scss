@@ -1,0 +1,135 @@
+/* 应用管理页面样式 */
+.app-management-container {
+  padding: 20px;
+  background-color: #f5f7fa;
+  min-height: calc(100vh - 60px);
+}
+
+/* 页面标题区域 */
+.app-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+
+  .back-button {
+    margin-right: 10px;
+  }
+
+  .title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #303133;
+  }
+}
+
+/* 合作伙伴信息区域 */
+.partner-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  padding: 15px;
+  background-color: #fff;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  
+  .info-item {
+    margin-right: 20px;
+    
+    .label {
+      color: #606266;
+      margin-right: 8px;
+    }
+    
+    .value {
+      color: #303133;
+      font-weight: 500;
+    }
+  }
+  
+  .create-app-container {
+    margin-left: auto;
+  }
+  
+  /* 移动设备上改为纵向排列 */
+  @media screen and (max-width: 768px) {
+    flex-direction: column;
+    align-items: flex-start;
+    
+    .info-item {
+      margin-right: 0;
+      margin-bottom: 5px;
+    }
+    
+    .create-app-container {
+      margin-left: 0;
+      margin-top: 15px;
+      align-self: center;
+      width: 100%;
+      text-align: center;
+      
+      .create-btn {
+        width: 80%;
+      }
+    }
+  }
+}
+
+/* 内容区域 */
+.content {
+  background-color: #fff;
+  border-radius: 4px;
+  padding: 20px;
+  box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.05);
+
+  .tab-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+}
+
+/* 应用列表容器 */
+.app-list-container {
+  width: 100%;
+  
+  .app-table {
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  .enter-btn {
+    padding: 6px 12px;
+  }
+  
+  .loading-container, .error-container {
+    padding: 20px 0;
+  }
+}
+
+/* 创建应用对话框 */
+.dialog-footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+
+/* 调试信息 */
+.debug-info {
+  background-color: #f0f0f0; 
+  padding: 10px; 
+  margin-bottom: 10px; 
+  border-radius: 4px;
+}
+
+/* 响应式调整 */
+@media (max-width: 768px) {
+  .app-management-container {
+    padding: 10px;
+  }
+
+  .content {
+    padding: 15px;
+  }
+} 

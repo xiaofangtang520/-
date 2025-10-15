@@ -1,0 +1,129 @@
+.app-mgt-app-card {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  width: 76px; 
+  height: 82px;
+  position: relative;
+  touch-action: none; /* 禁用浏览器默认触摸行为 */
+  -webkit-touch-callout: none; /* 禁止iOS上的触摸菜单 */
+  -webkit-tap-highlight-color: transparent; /* 移除iOS点击高亮 */
+  transition: transform 0.18s ease, opacity 0.18s ease;
+  cursor: pointer;
+  user-select: none;
+  margin: 0 8px 5px 0;
+  padding: 5px 0 0;
+  border-radius: 0;
+  vertical-align: top;
+  box-sizing: border-box;
+  
+  &:active {
+    transform: scale(0.96);
+  }
+  
+  &:hover {
+    background-color: rgba(0, 0, 0, 0.02);
+    
+    .app-icon {
+      transform: translateY(-2px);
+      box-shadow: 0 5px 10px rgba(0,0,0,0.12);
+    }
+  }
+  
+  &.being-dragged {
+    opacity: 0.5;
+    transform: scale(0.95);
+  }
+  
+  .app-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 4px;
+    color: white;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    transition: all 0.2s ease;
+    position: relative;
+    overflow: hidden;
+    
+    &::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 40%;
+      background: linear-gradient(to bottom, rgba(255,255,255,0.3), rgba(255,255,255,0));
+      border-radius: 14px 14px 0 0;
+    }
+    
+    span {
+      font-size: 24px;
+      position: relative;
+      z-index: 2;
+    }
+  }
+  
+  .app-name {
+    font-size: 14px;
+    color: #303133;
+    text-align: center;
+    width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    padding: 0;
+    margin: 0;
+    line-height: 1.2;
+  }
+}
+
+/* 移动端样式优化 */
+@media (max-width: 768px) {
+  .app-mgt-app-card {
+    width: 75px;
+    height: 90px; /* 增加高度，便于触摸 */
+    margin: 0 8px 10px 0; /* 增加底部间距，避免触摸干扰 */
+    padding: 8px 0 0; /* 增加顶部内边距 */
+    
+    &:active {
+      transform: scale(0.94); /* 更明显的按下效果 */
+      background-color: rgba(0, 0, 0, 0.03);
+    }
+    
+    .app-icon {
+      width: 60px; /* 增大触摸目标 */
+      height: 60px;
+      
+      span {
+        font-size: 24px;
+      }
+    }
+    
+    .app-name {
+      font-size: 13px;
+      margin-top: 4px; /* 增加间距 */
+    }
+  }
+}
+
+/* 占位元素样式 */
+.app-card-placeholder {
+  width: 76px; /* 与卡片宽度一致 */
+  height: 82px; /* 与卡片高度一致 */
+  margin: 0 8px 5px 0; /* 与卡片间距一致 */
+  padding: 0;
+  display: inline-block;
+  vertical-align: top;
+}
+
+@media (max-width: 768px) {
+  .app-card-placeholder {
+    width: 75px;
+    height: 90px;
+    margin: 0 8px 10px 0;
+  }
+} 

@@ -1,0 +1,16 @@
+{
+  "name": "database-tools",
+  "version": "1.0.0",
+  "description": "独立的数据库管理工具，不影响后端代码",
+  "private": true,
+  "scripts": {
+    "check-structure": "node check-db-structure.js",
+    "check-login": "node check-login-records.js",
+    "query-users": "node query-users.js",
+    "install-deps": "npm install mysql2 dotenv"
+  },
+  "dependencies": {
+    "mysql2": "^2.3.3",
+    "dotenv": "^16.0.3"
+  }
+} 

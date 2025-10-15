@@ -1,0 +1,28 @@
+// 合作伙伴管理组件样式
+.partners-management-container {
+  padding: 20px;
+}
+
+.filter-card {
+  margin-bottom: 20px;
+}
+
+.filter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.partners-card {
+  margin-bottom: 20px;
+}
+
+.pagination-container {
+  margin-top: 20px;
+  text-align: right;
+}
+
+.partner-detail {
+  max-height: 60vh;
+  overflow-y: auto;
+} 

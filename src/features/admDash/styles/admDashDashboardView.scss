@@ -1,0 +1,79 @@
+@use './admDashVariables.scss' as *;
+
+.dashboard-view {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f5f7fa;
+}
+
+.app-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: $spacing-lg;
+  max-width: 400px;
+}
+
+.app-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+
+  &:hover .app-icon {
+    transform: translateY(-5px);
+    box-shadow: $shadow-hover;
+  }
+}
+
+.app-icon {
+  width: $app-icon-size;
+  height: $app-icon-size;
+  border-radius: $app-icon-radius;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: $spacing-sm;
+  transition: all 0.3s ease;
+  box-shadow: $shadow-default;
+
+  .el-icon {
+    font-size: 30px;
+    color: white;
+  }
+}
+
+// 图标背景色
+.invite-icon {
+  background: $success-gradient;
+}
+
+.profile-icon {
+  background: $warning-gradient;
+}
+
+.notice-icon {
+  background: $primary-gradient;
+}
+
+.auth-partner-icon, .auth-partner.icon {
+  background: $danger-gradient;
+}
+
+.app-name {
+  font-size: 14px;
+  color: #303133;
+  margin-top: 5px;
+  font-weight: 500;
+}
+
+:deep(.el-badge__content.el-badge__content--danger) {
+  z-index: 1;
+}
+
+.dashboard-container {
+  padding: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+} 

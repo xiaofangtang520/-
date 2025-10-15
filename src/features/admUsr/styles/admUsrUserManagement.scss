@@ -1,0 +1,29 @@
+// 用户管理组件样式
+.user-management-container {
+  padding: 20px;
+  
+  .management-card {
+    margin-bottom: 20px;
+    
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      
+      h2 {
+        margin: 0;
+        font-size: 18px;
+      }
+      
+      .search-container {
+        width: 300px;
+      }
+    }
+  }
+  
+  .pagination-container {
+    margin-top: 20px;
+    display: flex;
+    justify-content: flex-end;
+  }
+} 

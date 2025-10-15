@@ -1,0 +1,93 @@
+.app-group-section {
+  margin: 0;
+  padding: 0;
+  position: relative;
+  border-radius: 0;
+  transition: all 0.18s ease;
+  background-color: #fff;
+  box-shadow: none;
+  width: 100%;
+  margin-bottom: 0;
+  
+  &::after {
+    display: none;
+  }
+  
+  /* 高亮效果 */
+  &.target-group-section {
+    background-color: #edf5ff;
+    box-shadow: inset 0 0 0 2px rgba(64, 158, 255, 0.25);
+    z-index: 5;
+  }
+}
+
+.group-header {
+  font-size: 15px;
+  font-weight: 500;
+  margin: 0; 
+  padding: 8px 12px 6px;
+  color: #333;
+  border-radius: 0;
+  position: relative;
+  transition: all 0.18s ease;
+  border-bottom: 1px solid #f5f5f5;
+  background-color: #fcfcfc;
+  
+  &.compact-group-header {
+    padding: 8px 12px 6px;
+    margin-bottom: 0;
+    font-size: 14px;
+    border-bottom: 1px solid #f5f5f5;
+  }
+  
+  &.target-group {
+    background-color: #edf5ff;
+    color: #409EFF;
+    font-weight: 500;
+  }
+}
+
+.app-mgt-app-list {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  margin: 0;
+  padding: 8px 10px 5px;
+  min-height: 60px;
+  position: relative;
+  border-radius: 0;
+  transition: all 0.18s ease;
+  line-height: 1;
+  font-size: 0; /* 消除inline元素间的空白 */
+  
+  & > * {
+    font-size: 14px; /* 恢复子元素的字体大小 */
+  }
+  
+  &.highlight-drop-area {
+    background-color: rgba(64, 158, 255, 0.06);
+    border: 1px dashed rgba(64, 158, 255, 0.35);
+    min-height: 60px;
+    padding: 8px 10px 5px;
+    margin: 0;
+  }
+}
+
+/* 移动端优化 */
+@media (max-width: 768px) {
+  /* 移动端优化分组标题 */
+  .group-header {
+    padding: 12px 15px 10px;
+    font-size: 16px;
+    
+    &.compact-group-header {
+      padding: 12px 15px 10px;
+      font-size: 15px;
+    }
+  }
+  
+  /* 移动端优化卡片列表 */
+  .app-mgt-app-list {
+    padding: 12px 12px 5px;
+  }
+} 

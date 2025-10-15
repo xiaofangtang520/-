@@ -1,0 +1,110 @@
+.login-view {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  position: relative;
+  z-index: 1;
+}
+
+.container {
+  width: 100%;
+  max-width: 400px;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.login-card {
+  width: 100%;
+  background-color: white;
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+  padding: 40px;
+  margin: 0 auto;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  }
+}
+
+.logo-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.logo {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #3a7bd5 0%, #6a5acd 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 20px rgba(58, 123, 213, 0.4);
+
+  .logo-icon {
+    color: white;
+    font-size: 36px;
+  }
+}
+
+.page-title {
+  text-align: center;
+  margin-bottom: 12px;
+  color: #303133;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.page-description {
+  text-align: center;
+  color: #909399;
+  margin-bottom: 30px;
+  font-size: 15px;
+}
+
+// 详细错误信息样式
+.detailed-error {
+  margin-top: 20px;
+  width: 100%;
+  
+  .error-details {
+    display: flex;
+    flex-direction: column;
+    
+    p {
+      margin-bottom: 5px;
+    }
+  }
+  
+  .error-technical-details {
+    margin-top: 10px;
+    padding: 10px;
+    background-color: #fff1f0;
+    border: 1px solid #ffa39e;
+    border-radius: 4px;
+    
+    pre {
+      white-space: pre-wrap;
+      word-break: break-all;
+      font-family: monospace;
+      font-size: 12px;
+      color: #333;
+    }
+  }
+}
+
+@media (max-width: 576px) {
+  .login-card {
+    padding: 30px 20px;
+  }
+}

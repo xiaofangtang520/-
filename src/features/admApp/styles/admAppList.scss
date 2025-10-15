@@ -1,0 +1,27 @@
+.app-list-view {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.search-bar {
+  display: flex;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+
+.search-input {
+  width: 300px;
+}
+
+.app-name-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
